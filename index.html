@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="main-header">
+        <h1>Expense List</h1>
+        <p>Add what you spent</p>
+      </header>
+
+      <section class="card">
+        <div class="card-header">Add Expense</div>
+        <div class="card-body">
+          <div class="form-group">
+            <label>Name:</label>
+            <input class="nameInput" type="text" placeholder="..." />
+          </div>
+          <div class="form-group">
+            <label>Amount:</label>
+            <input class="priceInput" type="number" placeholder="..." />
+          </div>
+          <p class="error-message">Please fill out all fields</p>
+          <button class="add-btn">Add</button>
+        </div>
+      </section>
+
+      <div class="total-display">Total: <span class="all">0</span> ₸</div>
+
+      <section class="card">
+        <div class="card-header">Expenses</div>
+        <div class="expense-list"></div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
